@@ -1,0 +1,22 @@
+{
+  "name": "pitch-black-theme",
+  "displayName": "Pitch Black Theme",
+  "description": "A true dark theme with pitch black backgrounds and high-contrast colors",
+  "version": "1.0.0",
+  "publisher": "your-name",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Pitch Black",
+        "uiTheme": "vs-dark",
+        "path": "./themes/pitch-black-color-theme.json"
+      }
+    ]
+  }
+}
